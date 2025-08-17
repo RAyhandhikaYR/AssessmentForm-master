@@ -1,0 +1,14 @@
+<resources>
+    <color name="colorPrimary">#000000</color>
+    <color name="colorOnPrimary">#FFFFFF</color>
+    <color name="colorSecondary">#2B2D42</color>
+    <color name="colorOnSecondary">#FFFFFF</color>
+    <color name="colorBackground">#F9F9F9</color>
+    <color name="colorOnBackground">#000000</color>
+    <color name="colorSurface">#FFFFFF</color>
+    <color name="colorOnSurface">#000000</color>
+    <color name="colorError">#D90429</color>
+    <color name="colorOnError">#FFFFFF</color>
+    <color name="colorDropdown">#7A7A7A</color>
+    <color name="colorOutline">#B0B0B0</color>
+</resources>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+
+        <!-- Untuk HINT (agar tidak bold) -->
+        <style name="HintTextStyle" parent="TextAppearance.MaterialComponents.Body1">
+            <item name="android:fontFamily">@font/poppins_regular</item>
+            <item name="android:textStyle">normal</item>
+        </style>
+</resources>

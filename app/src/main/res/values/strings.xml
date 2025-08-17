@@ -1,0 +1,45 @@
+<resources>
+    <string name="app_name">AssessmentForm</string>
+    <string name="title">Form Assessment Belajar Android</string>
+    <string name="title_result">Data Anda telah Diterima</string>
+
+    <!--INPUT TEXT-->
+    <string name="nim">NIM</string>
+    <string name="nim_hint">Masukkan NIM Anda</string>
+    <string name="nama">Nama</string>
+    <string name="nama_hint">Masukkan Nama Lengkap Anda</string>
+    <string name="versi_os">Nama Versi OS dan Bitnya</string>">
+    <string name="versi_os_hint">Masukkan Nama Versi OS dan Bitnya</string>
+    <string name="ram">RAM Pada Device Anda</string>">
+    <string name="ram_hint">Masukkan RAM Pada Device Anda</string>
+    <string name="cpu">CPU Pada Device Anda</string>
+    <string name="cpu_hint">Masukkan CPU Pada Device Anda</string>
+    <string name="ukuran_hp">Ukuran HP</string>
+    <string name="ukuran_hp_hint">Masukkan Ukuran HP Anda (Inch)</string>
+    <string name="versi_android_studio">Versi Android</string>
+    <string name="versi_android_studio_hint">Masukkan Versi Android Studio Anda</string>
+    <string name="os_hp">Masukkan OS Pada HP Anda</string>
+
+
+    <!--DROPDOWN-->
+    <string name="semester">Pilih Semester Anda</string>
+    <string name="device">Pilih Device Untuk Coding</string>">
+    <string name="os">Pilih OS Pada Device Anda</string>">
+    <string name="deployment">Pilih Deployment Aplikasi</string>
+    <string name="merk_hp">Pilih Merk HP Anda</string>
+    <string name="internet">Pilih Penggunaan Internet</string>
+    <string name="install_android_studio">Sudahkah Anda Menginstall Android Studio?</string>
+
+    <!--INFO DEVELOPER-->
+    <string name="created_by">Created By :</string>
+    <string name="nama_pengembang">Nama : Tetta Trisky</string>
+    <string name="nim_pengembang">NIM : 10122911</string>
+    <string name="txt_email">Email :</string>
+    <string name="email_pengembang">tetta.10122911@mahasiswa.unikom.ac.id</string>
+    <string name="instagram">Instagram :</string>
+    <string name="instagram_pengembang">https://instagram.com/tettris__</string>
+    <string name="title_activity_main2">MainActivity2</string>
+
+    <string name="submit">Simpan</string>
+
+</resources>

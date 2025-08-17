@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_margin="16dp"
+    android:padding="24dp"
+    app:cardCornerRadius="16dp"
+    app:cardElevation="8dp"
+    android:background="@color/colorDropdown">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <View
+            android:layout_width="36dp"
+            android:layout_height="4dp"
+            android:layout_gravity="center"
+            android:layout_marginBottom="16dp"
+            android:background="@drawable/bg_drag_handle" />
+
+        <TextView
+            android:id="@+id/tvCreatedBy"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/created_by"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="@color/colorDropdown"
+            android:paddingBottom="8dp" />
+
+        <TextView
+            android:id="@+id/tvNamaPengembang"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/nama_pengembang"
+            android:textSize="16sp"
+            android:textColor="@color/colorDropdown"
+            android:paddingBottom="4dp" />
+
+        <TextView
+            android:id="@+id/tvNimPengembang"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/nim_pengembang"
+            android:textSize="16sp"
+            android:textColor="@color/colorDropdown"
+            android:paddingBottom="12dp" />
+
+        <TextView
+            android:id="@+id/tvEmailLabel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/txt_email"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="@color/colorDropdown"
+            android:paddingBottom="4dp" />
+
+        <TextView
+            android:id="@+id/tvEmailPengembang"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/email_pengembang"
+            android:textSize="16sp"
+            android:textColor="@color/colorPrimary"
+            android:autoLink="email"
+            android:paddingBottom="12dp" />
+
+        <TextView
+            android:id="@+id/tvInstagramLabel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/instagram"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="@color/colorDropdown"
+            android:paddingBottom="4dp" />
+
+        <TextView
+            android:id="@+id/tvInstagramPengembang"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/instagram_pengembang"
+            android:textSize="16sp"
+            android:textColor="@color/colorPrimary"
+            android:autoLink="web"
+            android:paddingBottom="4dp" />
+
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>
